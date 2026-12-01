@@ -33,7 +33,7 @@ class ScreenshotHTMLRequest(BaseModel):
                     "files": ("index.html", self.index_html),
                     "width": (None, str(self.width)),
                     "format": (None, self.format),
-                    "skipNetworkIdleEvent ": (None, "false"),
+                    "skipNetworkIdleEvent": (None, "false"),
                     "waitForExpression": (None, "document.readyState === 'complete'"),
                     "waitDelay": (None, f"{self.wait_delay}s"),
                 },
